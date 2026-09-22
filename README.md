@@ -1,12 +1,11 @@
 # Hi there 👋 I'm Wahyu (Teguh Wahyudiono)
 
 ## 🚀 About Me
-Electrical Maintenance Engineer with 13+ years of experience in industrial automation, currently transitioning into software development and digital transformation.
+Experienced Operational Technology (OT) Specialist with over 13 years of hands-on background in breakdown response, real-time troubleshooting, commissioning, reliability improvement and preventive maintenance for electrical systems and industrial automation across manufacturing and smelter environments.
 
-🌱 Currently learning **Full-Stack Web Development**  
-⚡ Background in **PLC, DCS, Instrumentation & Industrial Automation**  
-💻 Building web-based solutions for maintenance & industrial systems  
-🎯 Goal : combine OT (Operational Technology) + IT for Industry 4.0 solutions
+My technical experience covers control systems, PLC, DCS, high-current induction heating systems and electrolytic processes. Combined with a B.S. in Informatics Engineering (Software Engineering, 2025), I bring deep domain expertise to build practical digital tools for industry.
+
+Bridging OT and IT, I am passionate about software engineering and industrial digital transformation. I am seeking new opportunities in IT/OT integration and software engineering.
 
 ## 🛠️ Tech Stack (Learning / Basic Level)
 - Git & GitHub (Learning)
