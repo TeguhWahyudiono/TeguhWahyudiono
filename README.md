@@ -1,11 +1,11 @@
 # Hi there 👋 I'm Wahyu (Teguh Wahyudiono)
 
 ## 🚀 About Me
-Experienced Operational Technology (OT) Specialist with over 13 years of hands-on background in breakdown response, real-time troubleshooting, commissioning, reliability improvement and preventive maintenance for electrical systems and industrial automation across manufacturing and smelter environments.
+Industrial Automation, Electrical & Instrumentation (E&I) and Operational Technology (OT) practitioner with over 13 years of field experience spanning 10+ years in manufacturing, 1 year in copper smelting and currently working in a petrochemical company, supported by Bachelor’s Degree in Informatics Engineering (2025).
 
-My technical experience covers control systems, PLC, DCS, high-current induction heating systems and electrolytic processes. Combined with a B.S. in Informatics Engineering (Software Engineering, 2025), I bring deep domain expertise to build practical digital tools for industry.
+Experienced in troubleshooting PLC/HMI and minor logic modifications (Mitsubishi Q/FX), supporting HollySys DCS commissioning, calibrating 4-20 mA instruments, high-current DC rectifiers for electrolysis processes and induction heating systems for leaf-spring heating, as well as being familiar with Fanuc robot technology.
 
-Bridging OT and IT, I am passionate about software engineering and industrial digital transformation. I am seeking new opportunities in IT/OT integration and software engineering.
+Ready to grow into an Engineering role by combining strong field troubleshooting skills with modern IT/software knowledge.
 
 ## 🛠️ Tech Stack (Learning / Basic Level)
 - Git & GitHub (Learning)
